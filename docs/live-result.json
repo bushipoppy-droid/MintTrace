@@ -1,0 +1,34 @@
+{
+  "mode": "live",
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "at": "2026-12-08T10:04:32.931Z",
+  "cached": false,
+  "symbol": "USDC",
+  "slot": 478951362,
+  "chain": "8567689451.484422",
+  "indexed": "8588017664.731446",
+  "decimals": 6,
+  "delta": {
+    "equal": false,
+    "units": "20328213.247024",
+    "pct": 0.237265
+  },
+  "pools": 12,
+  "sources": [
+    {
+      "id": "market",
+      "status": "ok",
+      "at": "2026-12-08T10:04:32.858Z"
+    },
+    {
+      "id": "supply",
+      "status": "ok",
+      "at": "2026-12-08T10:04:32.546Z"
+    },
+    {
+      "id": "pools",
+      "status": "ok",
+      "at": "2026-12-08T10:04:32.931Z"
+    }
+  ]
+}
